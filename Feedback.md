@@ -9,4 +9,4 @@
 
 3."From an education perspective: the card is collected when you remember the symbol. Please add a "I remember" button."
 
-3.we have now added a "I remember" button that when you click it will show on the right side of the box and it don't be repeated and we have also changed a little about the next/skip button which when you click it won't show on the right box.
+3.we have now added a "I remember" button that when you click it, it will show on the left side of the box and it don't be repeated and we have also changed a little about the next/skip button which when you click it won't show on the left box but does bring you to a new consonant.
